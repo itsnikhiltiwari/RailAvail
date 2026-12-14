@@ -1,0 +1,203 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: #f5f7fb;
+    width: 380px;
+}
+
+.container {
+    padding: 20px;
+}
+
+h1 {
+    font-size: 22px;
+    margin-top: 0;
+    margin-bottom: 20px;
+    color: #172554;
+}
+
+h2 {
+    font-size: 16px;
+    margin-bottom: 10px;
+    color: #1e293b;
+}
+
+.form-group {
+    margin-bottom: 14px;
+}
+
+label {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: #334155;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    font-size: 14px;
+    background: white;
+}
+
+input:focus,
+select:focus {
+    outline: none;
+    border-color: #2563eb;
+}
+
+.date-row {
+    display: flex;
+    gap: 10px;
+}
+
+.date-row .form-group {
+    width: 50%;
+}
+
+.checkbox {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 18px;
+}
+
+.checkbox input {
+    width: auto;
+}
+
+.checkbox label {
+    margin: 0;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: #2563eb;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+button:disabled {
+    background: #94a3b8;
+    cursor: not-allowed;
+}
+
+#status {
+    text-align: center;
+    font-size: 13px;
+    margin: 12px 0;
+    min-height: 16px;
+}
+
+#activeSearch {
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 12px;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #dbe1ea;
+    margin: 18px 0;
+}
+
+/* Train Results */
+
+#trainResults {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-height: 350px;
+    overflow-y: auto;
+}
+
+.train-card {
+    background: white;
+    border: 1px solid #dbe1ea;
+    border-radius: 10px;
+    padding: 13px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.04);
+}
+
+.train-card h3 {
+    font-size: 14px;
+    margin: 0 0 7px;
+    color: #1e293b;
+}
+
+.train-number {
+    color: #64748b;
+    font-size: 12px;
+    margin-bottom: 12px;
+}
+
+.train-timing {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.train-timing strong {
+    display: block;
+    font-size: 15px;
+    color: #0f172a;
+}
+
+.train-timing small {
+    font-size: 11px;
+    color: #64748b;
+}
+
+.train-duration {
+    font-size: 11px;
+    color: #64748b;
+    text-align: center;
+}
+
+.train-station {
+    font-size: 11px;
+    color: #475569;
+}
+
+.monitor-train-button {
+    width: 100%;
+    padding: 9px;
+    font-size: 12px;
+    background: #0f766e;
+}
+
+.monitor-train-button:hover {
+    background: #115e59;
+}
+
+.no-trains {
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+    color: #64748b;
+    font-size: 13px;
+    text-align: center;
+}

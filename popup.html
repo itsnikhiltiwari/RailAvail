@@ -1,0 +1,144 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Train Seat Alert</title>
+
+    <link rel="stylesheet" href="popup.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>🚆 Train Seat Alert</h1>
+
+        <!-- Email -->
+        <div class="form-group">
+            <label>Email for notification</label>
+            <input
+                type="email"
+                id="email"
+                placeholder="example@gmail.com"
+            >
+        </div>
+
+        <!-- From Station -->
+        <div class="form-group">
+            <label>From Station Code</label>
+            <input
+                type="text"
+                id="fromStation"
+                placeholder="e.g. PNBE"
+            >
+        </div>
+
+        <!-- To Station -->
+        <div class="form-group">
+            <label>To Station Code</label>
+            <input
+                type="text"
+                id="toStation"
+                placeholder="e.g. NDLS"
+            >
+        </div>
+
+        <!-- Dates -->
+        <div class="date-row">
+
+            <div class="form-group">
+                <label>Travel From</label>
+                <input type="date" id="fromDate">
+            </div>
+
+            <div class="form-group">
+                <label>Travel To</label>
+                <input type="date" id="toDate">
+            </div>
+
+        </div>
+
+        <!-- Class -->
+        <div class="form-group">
+            <label>Travel Class</label>
+
+            <select id="travelClass">
+                <option value="SL">Sleeper (SL)</option>
+                <option value="3A">AC 3 Tier (3A)</option>
+                <option value="2A">AC 2 Tier (2A)</option>
+                <option value="1A">AC First Class (1A)</option>
+                <option value="CC">Chair Car (CC)</option>
+                <option value="2S">Second Sitting (2S)</option>
+            </select>
+        </div>
+
+        <!-- Alternate Trains -->
+        <div class="checkbox">
+            <input type="checkbox" id="alternateTrains">
+            <label for="alternateTrains">
+                Allow alternate trains
+            </label>
+        </div>
+
+        <!-- Alternate Classes -->
+        <div class="checkbox">
+            <input type="checkbox" id="alternateClasses">
+            <label for="alternateClasses">
+                Allow alternate classes
+            </label>
+        </div>
+
+        <!-- Search Button -->
+        <button id="monitorButton">
+            🔍 Search Trains
+        </button>
+
+        <p id="status"></p>
+
+        <hr>
+
+        <!-- Active Search -->
+        <h2>Active Search</h2>
+
+        <div id="activeSearch">
+            No active search.
+        </div>
+
+        <hr>
+
+        <!-- Real Train Results -->
+        <h2>🚆 Available Trains</h2>
+
+        <div id="trainResults">
+            Search trains to see results.
+        </div>
+
+    </div>
+
+
+
+<hr>
+
+<h2>⚙️ Monitoring Settings</h2>
+
+<div id="monitoringDetails">
+    No train selected.
+</div>
+
+<button id="startMonitoringButton">
+    ▶ Start Monitoring
+</button>
+
+<button id="stopMonitoringButton"
+        style="background: #dc2626; margin-top: 8px;">
+    ■ Stop Monitoring
+</button>
+
+<p id="monitoringStatus"></p>
+
+ <script src="popup.js"></script>
+</body>
+</html>
