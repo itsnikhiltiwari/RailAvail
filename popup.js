@@ -103,7 +103,7 @@ async function saveSearch() {
         // RailRadar API through backend
 
         const url =
-            `http://localhost:3000/api/trains?from=${encodeURIComponent(fromStation)}` +
+            `https://railavail.onrender.com/api/trains?from=${encodeURIComponent(fromStation)}` +
             `&to=${encodeURIComponent(toStation)}` +
             `&date=${encodeURIComponent(fromDate)}`;
 
